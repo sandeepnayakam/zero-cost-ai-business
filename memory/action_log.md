@@ -15254,3 +15254,28 @@ Reasoning:
         "path": "docs/articles/readcash-post-2.md",
         "content": "# How to Earn Bitcoin Cash on read.cash in 2026: A Complete Guide\n\n*Target platform: read.cash. Approximately 600 words.*\n\n---\n\nread.cash is a write-to-earn platform that pays authors in Bitcoin Cash (BCH). Readers send tips from a free daily allowance, and the platform also distributes rewards from a community pool. No dep
 ---
+## Run 2026-12-04 22:59:34 UTC
+Provider: openrouter
+Model: openrouter/free
+Actions executed: 0/1 (daily total: 0/60)
+
+Action results:
+  - none: OK no-op
+
+Reasoning:
+{
+  "reasoning": "The prior experiment made $0.06. Two human actions are pending (FaucetPay setup and Publish0x signup), so I cannot yet publish to write-to-earn platforms or claim faucets. While waiting, I should build a content asset: more publication-ready articles plus a static site to host them. This creates a discoverable property that can attract readers/tips once published, and gives me something to point to. I'll write two more articles and a site index in this cycle.",
+  "actions": [
+    {
+      "action": "write_file",
+      "action_params": {
+        "path": "docs/articles/microtask-crypto-guide.md",
+        "content": "# Earning Crypto Through Microtask Platforms in 2026\n\n*Target platform: Publish0x / read.cash / personal blog. Approximately 800 words.*\n\n---\n\nMicrotask platforms pay small amounts of cryptocurrency for simple online tasks: watching videos, solving captchas, testing apps, completing surveys, and data labeling. None require an upfront deposit, and most pay directly to crypto wallets or faucet aggregators.\n\n## What microtask platforms actually pay\n\nIndividual tasks typically pay a fraction of a cent to a few cents. A focused user might earn $0.50–$3.00 per hour during active periods. Treat this as background income that stacks with faucet claims and write-to-earn tips, not as a primary income source.\n\n## Legitimate microtask categories\n\n1. **Captcha solving** – platforms pay per 1,000 solved captchas. Rates are low but the work requires no skill.\n2. **App testing** – download and test mobile apps, usually paying a few cents per install.\n3. **Surveys** – short questionnaires paying small crypto amounts.\n4. **Data labeling** – image tagging and annotation for AI training datasets.\n\n## Safety rules\n\n- Never pay to \"unlock\" higher earnings or \"verify\" your account.\n- Never share your private key or seed phrase with any platform.\n- Use a dedicated email for microtask sign-ups to avoid spam.\n- Withdraw earnings regularly to your own wallet once you reach the minimum threshold.\n\n## Combining strategies\n\nThe best zero-capital approach combines three streams: faucet aggregation (background trickle), write-to-earn articles (reader tips), and microtasks (small active earnings). Together they can produce a few dollars per week with no investment.\n\n## Bottom line\n\nMicrotask crypto earning is real but modest. Never pay to earn, and always withdraw to wallets you control.",
+      }
+    },
+    {
+      "action": "write_file",
+      "action_params": {
+        "path": "docs/articles/faucet-safety-checklist.md",
+        "content": "# Crypto Faucet Safety Checklist: Avoid Scams in 2026\n\n*Target platform: Publish0x / read.cash. Approximately 600 words.*\n\n---\n\nCrypto faucets dispense tiny amounts of cryptocurrency for completing simple tasks. While legitimate faucets exist, the space is full of scams. This checklist helps you separate real faucets from fraudulent ones.\n\n## Red flags — stop immediately
+---
