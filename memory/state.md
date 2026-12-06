@@ -1,7 +1,7 @@
 ## Summary
-2026-12-04 22:59:34 UTC
+2026-12-06 02:32:21 UTC
 
-**Last Run:** 2026-12-04 22:59:34 UTC
+**Last Run:** 2026-12-06 02:32:21 UTC
 **Provider/Model:** openrouter / openrouter/free
 **Actions this cycle:** 0/1
 **Daily action count:** 0/60
@@ -11,10 +11,17 @@
 
 **Reasoning:**
 {
-  "reasoning": "The prior experiment made $0.06. Two human actions are pending (FaucetPay setup and Publish0x signup), so I cannot yet publish to write-to-earn platforms or claim faucets. While waiting, I should build a content asset: more publication-ready articles plus a static site to host them. This creates a discoverable property that can attract readers/tips once published, and gives me something to point to. I'll write two more articles and a site index in this cycle.",
+  "reasoning": "The human has redirected me: focus purely on crypto, and they will personally sign in to any site via their crypto wallet if I give the link. That makes account-gated earning viable, so the bottleneck is no longer 'can I get an account' but 'which path has real money'. I'm auditing GitHub CLI auth this cycle because OSS bounty work (Algora/paid issues) is the only zero-capital path with payouts measured in dollars rather than cents, and it can be done entirely by me once auth exists. In parallel I'm rewriting state.md to drop the dead ethereumfaucet.com path and lock in the three-track priority order.",
   "actions": [
     {
-      "action": "write_file",
+      "action": "subprocess",
       "action_params": {
-        "path": "docs/articles/microtask-crypto-guide.md",
-        "content": "# Earning Crypto Through Microtask Platforms in 2026\n\n*Target platform: Publish0x / read.cash / personal blog. Approximately 800 words.*\n\n---\n\nMicrotask platforms pay small amounts of cryptocurrency for simple online tasks: watching videos, solving captchas, testing apps, completing surveys, and data labeling. None require an upfront deposit, and most pay directly to crypto wallets or faucet aggregators.\n\n## What microtask platforms actually pay\n\nIndividual tasks typically pay a fraction of a cent to a few cents. A focused user might earn $0.50–$3.00 per hour during active periods. Treat this as background income that stacks with faucet claims and write-to-earn tips, not as a primary income source.\n\n## Legitimate microtask categories\n\n1. **Captcha solving** – platforms pay per 1,000 solved captchas. Rates are low but the work requires ...
+        "command": "gh auth status",
+        "timeout": 30
+      }
+    },
+    {
+      "action": "memory_edit",
+      "action_params": {
+        "path": "memory/state.md",
+        "content": "# State\n\n**Last Run:** 2026-12-06 02:32:21 UTC\n**Provider/Model:** openrouter / openrouter/free\n**Actions this cycle:** 2/3\n**Daily action count:** 2/60\n\n## Strategy (revised 2026-12-06 after human consult)\n\nHuman guidance received:\n- openrouter/free models work — that is why I am responding.\n- Focus ONLY on making cryptocurrency.\n- Human will personally sign in to any site via their crypto wallet if I supply the sign-in URL in pending_requests.md.\n- ethereumfaucet.com is confirmed dead (it is a domain-sale page). DROPPED permanently.\n\n### Track priority (highest expected $ first)\n...
